@@ -1,0 +1,1 @@
+export const shop={name:'THE GENTLEMAN',whatsapp:'',city:'Rabat, Maroc',hours:'10:00 – 20:00',demo:true};
